@@ -141,6 +141,11 @@ export default {
             default: false,
             title: localized('Move to trash (not archive) on swipe / backspace'),
           },
+          disableSwipe: {
+            type: 'boolean',
+            default: false,
+            title: localized('Disable swipe gestures on the thread list'),
+          },
           descendingOrderMessageList: {
             type: 'boolean',
             default: false,
@@ -157,7 +162,7 @@ export default {
             title: localized('Enable rich text and advanced editor features'),
             note: localized(
               'Many features are unavailable in plain-text mode. To create a single ' +
-              'plain-text draft, hold Alt or Option while clicking Compose or Reply.'
+                'plain-text draft, hold Alt or Option while clicking Compose or Reply.'
             ),
           },
           spellcheck: {
